@@ -1,10 +1,10 @@
 # Advanced Export Filters
 
-The connector on its own lets you narrow a product export by **channel, currency, SKU and status**. Shopify Pro adds the rest of UnoPim's filter set to the Shopify export, so you can send exactly the slice of the catalog you mean to - and nothing else.
+Along with filtering by **channel, currency, SKU and status**, the Shopify Product export supports UnoPim's full filter set, so you can send exactly the slice of the catalog you mean to - and nothing else.
 
-Open **Data Transfer → Exports → Create Export**, set **Type** to `Shopify Product`, and the **Filters** panel now carries these extra fields.
+Open **Data Transfer → Exports → Create Export**, set **Type** to `Shopify Product`, and configure the **Filters** panel.
 
-![A Shopify Product export with every Pro filter marked](./images/pro-export-filters-panel.png)
+![Shopify Product export filters](./images/pro-export-filters-panel.png)
 
 ---
 
@@ -71,7 +71,7 @@ This is the filter that keeps half-finished products out of a live store.
 | **Updated products between two dates** | **Start date**, **End date** | Products changed in that range. |
 | **Updated products since last export** | - | Products changed since this profile last ran. |
 
-**Updated since last export** is the one to reach for on a [scheduled export](./pro-scheduled-exports): a nightly job that only sends what actually changed, instead of re-pushing the whole catalog every night.
+**Updated since last export** is the one to reach for on a [scheduled export](./scheduled-exports): a nightly job that only sends what actually changed, instead of re-pushing the whole catalog every night.
 
 ---
 
@@ -93,7 +93,7 @@ Turning **With Media** off is not just cosmetic - no files are uploaded to Shopi
 
 ## Export with Catalog Pricing
 
-Found in the **Output** panel alongside **With Media** and **With Associations**, **Export with Catalog Pricing** controls whether the export runs Shopify Pro's post-export catalog synchronization phases.
+Found in the **Output** panel alongside **With Media** and **With Associations**, **Export with Catalog Pricing** controls whether the export runs the post-export catalog synchronization phases.
 
 - **On (default for new and existing profiles):** Publishes products to active auto-publish catalogs, unpublishes excluded products from catalog publications, and pushes fixed catalog prices, B2B quantity rules (MOQ, increment, maximum), and volume price breaks to Shopify price lists.
 - **Off:** Exports only core product data and sales-channel publications, skipping catalog pricing and catalog unpublishing phases for faster runs.
@@ -102,7 +102,7 @@ Found in the **Output** panel alongside **With Media** and **With Associations**
 
 ## Category and metaobject exports
 
-Pro also adds filters to two other export types:
+Additional filters are also available on two other export types:
 
 | Export type | Filter | What it does |
 |---|---|---|

@@ -1,9 +1,9 @@
 # Scheduled Exports
 
-Without Pro, an export runs when you click **Export Now**. With Pro, an export profile can carry a **schedule** - a cron expression that UnoPim runs on its own, as often as every minute.
+By default, an export runs when you click **Export Now**. You can also attach a **schedule** to an export profile - a cron expression that UnoPim runs on its own, as often as every minute.
 
 > [!IMPORTANT]
-> A schedule only fires if your server cron is calling `php artisan schedule:run` every minute **and** a queue worker is running. See [Pro Installation](./pro-installation#enable-the-server-scheduler).
+> A schedule only fires if your server cron is calling `php artisan schedule:run` every minute **and** a queue worker is running. See [Installation](./installation#enable-the-server-scheduler).
 
 ---
 

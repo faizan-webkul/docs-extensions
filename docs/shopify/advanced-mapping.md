@@ -1,10 +1,8 @@
 # Advanced Mapping
 
-Shopify Pro extends the mapping screens the connector already ships. Nothing moves - the same **Export Mappings**, **Import Mappings** and **Metafield Definitions** screens simply gain fields that were greyed out with a *Pro* badge before.
+The connector includes extended mapping options directly inside **Export Mappings**, **Import Mappings**, and **Metafield Definitions**:
 
-Three things are added:
-
-- **Money and the extra measurement metafield types**
+- **Money and extended measurement metafield types**
 - **Association mapping** - related, complementary and bundle products
 - **External media mapping** - image and video URL attributes
 
@@ -12,32 +10,32 @@ Three things are added:
 
 ## Money and measurement metafield types
 
-Go to **Shopify → Metafield Definitions → Create** (or edit an existing definition). The **Type** dropdown now unlocks **Money** and the measurement types beyond Weight, Volume and Dimension.
+Go to **Shopify → Metafield Definitions → Create** (or edit an existing definition). The **Type** dropdown supports **Money** and Shopify's full set of measurement types.
 
 ### Money
 
 A **money** metafield stores an amount with a currency, exactly as Shopify models a price.
 
-Pick **Money** as the type, then select a UnoPim **price attribute** as the source. Price attributes only appear in this list with Pro installed - the connector on its own does not offer them for metafields.
+Pick **Money** as the type, then select a UnoPim **price attribute** as the source.
 
 Use it for things like a recommended retail price, a dealer price, or a deposit amount that should live next to the product rather than replace its price.
 
 ### Measurement
 
-A **measurement** metafield stores a value with a unit. **Weight**, **Volume** and **Dimension** are available without Pro. Pro unlocks the other Shopify measurement types, such as area, distance, duration, energy, power, speed, temperature and voltage.
+A **measurement** metafield stores a value with a unit. Alongside **Weight**, **Volume**, and **Dimension**, the connector supports Shopify's other measurement types, including area, distance, duration, energy, power, speed, temperature, and voltage.
 
 Pick **Measurement** as the type and choose a UnoPim measurement attribute. The unit, the minimum and the maximum are read from the attribute, so the definition exported to Shopify carries the same validation you set in UnoPim.
 
 ![Measurement types in the metafield Type dropdown](./images/pro-metafield-measurement.png)
 
 > [!NOTE]
-> The metafield definition screen also picks up the extra measurement types Pro adds, complete with a unit selector, numeric input and their validation rules.
+> The metafield definition screen includes unit selection, numeric input, and validation rules for all supported measurement types.
 
 ---
 
 ## Association mapping
 
-UnoPim associations describe how products relate to each other. Shopify has its own versions of that idea, and Pro maps one onto the other.
+UnoPim associations describe how products relate to each other, and the connector maps them directly to Shopify relationships.
 
 Go to **Shopify → Export Mappings** and scroll to **Association Mapping**.
 

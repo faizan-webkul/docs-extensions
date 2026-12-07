@@ -2,10 +2,10 @@
 
 A **catalog** in Shopify is how one store sells the same product at a different price to a different audience - a region, a country, or a B2B company location. Shopify stores this as a *catalog* attached to one or more *markets*, with a *price list* behind it.
 
-Shopify Pro lets you build and maintain those catalogs from UnoPim, manage which products belong to each catalog, configure **B2B Quantity Rules (MOQ, Increments, Maximum Limits)** and **Volume Pricing Breaks**, and push or import prices seamlessly.
+The **UnoPim Shopify Connector** lets you build and maintain those catalogs from UnoPim, manage which products belong to each catalog, configure **B2B Quantity Rules (MOQ, Increments, Maximum Limits)** and **Volume Pricing Breaks**, and push or import prices seamlessly.
 
 > [!IMPORTANT]
-> Catalogs and catalog prices work with both **Manual** (custom app) and **SaaS** Shopify credentials.
+> Catalogs and catalog prices work with both **Manual** (custom app) and **SaaS** Shopify credentials. For manual custom apps, make sure the required **Markets** and **Companies** (for B2B catalogs) permissions are enabled in your [Shopify API Scopes](./shopify-setup#step-7---configure-api-scopes).
 
 ---
 
@@ -125,7 +125,7 @@ Click **Volume Rules** (or **Edit** inside the **Applied** popover) to open the 
 Click **+ Set volume pricing** to define quantity-based price tiers in the catalog's currency:
 
 1. The first row displays the **Minimum** quantity (synced automatically from the **Minimum** rule above) paired with the catalog **Price** (base unit price at MOQ).
-2. Add one or more discount tiers (**Break 1**, **Break 2**, ...) using **Add break**, entering a **Min Qty** and **Price** for each tier.
+2. Add up to **10** discount tiers (**Break 1**, **Break 2**, ...) using **Add break**, entering a **Min Qty** and **Price** for each tier (matching Shopify's B2B limit of 10 volume price breaks per variant).
 3. Use the delete icon beside any break to remove a single tier, or **Delete break** / **Delete all** to clear volume pricing while keeping quantity rules intact.
 
 #### Validation rules
@@ -184,7 +184,7 @@ If Shopify refuses something, the reason is written back onto the catalog and sh
 
 Catalog **prices**, **B2B quantity rules**, **volume pricing breaks**, and **excluded-product unpublishing** are synced automatically during the **Shopify Product** export when **Export with Catalog Pricing** is enabled in the export's **Output** settings (enabled by default).
 
-Run your **Shopify Product** export for the same credential. After core products finish syncing, Pro runs follow-up phases to:
+Run your **Shopify Product** export for the same credential. After core products finish syncing, the connector runs follow-up phases to:
 
 - Unpublish excluded SKUs from each catalog's Shopify publication and delete their fixed prices/breaks from the catalog price list.
 - Push fixed prices, B2B quantity rules (`minimum`, `increment`, `maximum`), and volume price breaks (`quantityPriceBreaks`) to Shopify.
